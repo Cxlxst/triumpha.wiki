@@ -5,4 +5,7 @@ A l'arrivée des jeux olympiques, on souhaite créer une API nous permettant de 
 
 En duo avec [@lucastreille](https://github.com/lucastreille)
 
-<!-- ### Fonctionnement-->
+### Fonctionnement
+1. Vérifier que les informations de connexion BDD sont les bonnes (suivant votre configuration locale, les ports et le mot de passe ne sont pas les mêmes)
+2. Installer la BDD disponible dans l'onglet [Ressources](https://github.com/Cxlxst/triumpha/wiki/Ressources)
+3. Lancer le serveur. Il est possible de le faire depuis l'interface de votre IDE ou via le terminal avec la commande `mvn spring-boot:run`
