@@ -10,3 +10,26 @@ En duo avec [@lucastreille](https://github.com/lucastreille)
 2. Installer la BDD disponible dans l'onglet [Ressources](https://github.com/Cxlxst/triumpha/wiki/Ressources)
 3. Lancer votre serveur local (MAMP, XAMPP...)
 4. Lancer le serveur Java. Il est possible de le faire depuis l'interface de votre IDE ou via le terminal avec la commande `mvn spring-boot:run`
+
+### Routes Postman
+Base de la route http://localhost:8080
+
+/users → Affiche tous les utilisateurs enregistrés
+
+/users/{uuid} → Affiche l'utilisateur lié à l'uuid
+
+/auth/signup → Inscription, voilà un exemple pour le json à entrer dans le body
+
+`{
+    "name":"DOE",
+    "firstname": "John",
+    "email" : "john.doe@gmail.com",
+    "mdp" : "YigkP3Xg!AEa1?yF"
+}`
+
+/auth/login → Connexion, voilà un exemple pour le json à entrer dans le body
+
+`{
+    "email": "john.doe@gmail.com",
+    "password" : "YigkP3Xg!AEa1?yF"
+}`
