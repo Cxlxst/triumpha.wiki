@@ -14,11 +14,11 @@ En duo avec [@lucastreille](https://github.com/lucastreille)
 ### Routes Postman
 Base de la route http://localhost:8080
 
-/users → Affiche tous les utilisateurs enregistrés
+[GET] /users → Affiche tous les utilisateurs enregistrés
 
-/users/{uuid} → Affiche l'utilisateur lié à l'uuid
+[GET] /users/{uuid} → Affiche l'utilisateur lié à l'uuid
 
-/auth/signup → Inscription, voilà un exemple pour le json à entrer dans le body
+[POST] /auth/signup → Inscription, voilà un exemple pour le json à entrer dans le body
 
 `{
     "name":"DOE",
@@ -27,9 +27,33 @@ Base de la route http://localhost:8080
     "mdp" : "YigkP3Xg!AEa1?yF"
 }`
 
-/auth/login → Connexion, voilà un exemple pour le json à entrer dans le body
+[POST] /auth/login → Connexion, voilà un exemple pour le json à entrer dans le body
 
 `{
     "email": "john.doe@gmail.com",
     "password" : "YigkP3Xg!AEa1?yF"
 }`
+
+[POST] /events → Enregistre un évènement, voilà un exemple pour le json à entrer dans le body
+
+`{
+    "title": "Catch",
+    "description": "Une description",
+    "eventDate": "2024-05-16",
+    "startHour": "09:00:00",
+    "endHour": "17:00:00"
+}`
+
+[GET] /events → Affiche tous les évènements
+
+[GET] /events{uuid} → Affiche l'évènement lié à l'uuid
+
+[POST] /reservation → Enregistre une réservation, voilà un exemple pour le json à entrer dans le body
+
+`{
+    "title": "Réservation 1",
+    "userUUID": "cc2d58e2-6be7-438f-b5ca-79bc4b545cd2",
+    "eventUUID": "48e5a2b2-8474-4232-871d-84287ad046f8"
+}`
+
+[GET] /reservation → Affiche toutes les réservations
